@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+
+        <!-- Contenido principal -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <!-- Sección de descripción con imagen -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@mipmap/fundador"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Ícono de fundador"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Informacion"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#6C4DD3"
+                    android:layout_marginBottom="4dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Se obtiene en 14 meses"
+                    android:textSize="14sp"
+                    android:textColor="#888888"/>
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+    <!-- Sección: Básicas -->
+    <LinearLayout
+        android:id="@+id/basicasLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F1FB"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="0dp"
+        android:elevation="2dp"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Básicas"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <ProgressBar
+                android:id="@+id/progressBarBasicas"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="8dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="9"
+                android:progress="3"
+                android:progressTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewBasicas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 6"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <!-- Fin cuadro Básicas -->
+
+    <!-- Sección: Opcionales -->
+    <LinearLayout
+        android:id="@+id/opcionalesLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F1FB"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="0dp"
+        android:elevation="2dp"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opcionales"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <ProgressBar
+                android:id="@+id/progressBarOpcionales"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="8dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="6"
+                android:progress="2"
+                android:progressTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewOpcionales"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 6"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <!-- Fin cuadro Opcionales -->
+
+        <!-- Sección: Personales -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Personales"
+                android:textColor="#6C4DD3"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="4dp">
+
+                <ProgressBar
+                    android:id="@+id/progressBarPersonales"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="8dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:max="6"
+                    android:progress="2"
+                    android:progressTint="#6C4DD3" />
+
+                <TextView
+                    android:id="@+id/textViewPersonales"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 de 3"
+                    android:textColor="#888888"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Sección: Especialidades -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="ESPECIALIDADES"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+            <CheckBox
+        android:id="@+id/checkBoxBronce"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plata" />
+
+    <CheckBox
+        android:id="@+id/checkBoxPlata"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Oro" />
+
+        <!-- Sección: Acción Comunitaria -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="ACCION COMUNITARIA    10 Créditos"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <!-- Sección: Vida de Grupo -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="VIDA DE GRUPO"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <!-- Campamento -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:text="Campamento"
+            android:textColor="#140D1C"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <SeekBar
+                android:id="@+id/seekBarCampamento"
+                android:layout_width="0dp"
+                android:layout_height="24dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="2"
+                android:progress="0"
+                android:progressTint="#6C4DD3"
+                android:thumbTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewCampamento"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 2"
+                android:textColor="#141217"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Peregrinaje -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:text="Peregrinaje"
+            android:textColor="#140D1C"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <SeekBar
+                android:id="@+id/seekBarPeregrinaje"
+                android:layout_width="0dp"
+                android:layout_height="24dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="3"
+                android:progress="0"
+                android:progressTint="#6C4DD3"
+                android:thumbTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewPeregrinaje"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 2"
+                android:textColor="#141217"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Proyecto de Servicio -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:text="Proyecto de Servicio"
+            android:textColor="#140D1C"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <SeekBar
+                android:id="@+id/seekBarProyectoServicio"
+                android:layout_width="0dp"
+                android:layout_height="24dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="1"
+                android:progress="0"
+                android:progressTint="#6C4DD3"
+                android:thumbTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewProyectoServicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 1"
+                android:textColor="#141217"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Sección: Ciclos Institucionales -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="CICLOS INSTITUCIONALES"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/checkBoxDistrital"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Distrital" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 3"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/checkBoxRegional"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Regional" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 3"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/checkBoxNacional"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Nacional" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 3"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Sección: Cursos y Talleres -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="CURSOS Y TALLERES"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/checkBoxHorqueta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CANOA [ORO]"
+            android:textColor="#888888"
+            android:textStyle="italic" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="NOCHES DE VIDA AL AIRE LIBRE"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <SeekBar
+                android:id="@+id/seekBarNoches"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:max="10"
+                android:progress="0"
+                android:progressTint="#6C4DD3"
+                android:thumbTint="#6C4DD3" />
+
+            <TextView
+                android:id="@+id/textViewNoches"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 de 12"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Concursos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="CONCURSO DE VIDA AL AIRE LIBRE"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/checkBoxNivelBronce1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NIVEL ORO"
+            android:textColor="#888888"
+            android:textStyle="italic" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#F5F1FB"
+            android:padding="8dp"
+            android:text="CONCURSO DE ACCION COMUNITARIA"
+            android:textColor="#6C4DD3"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/checkBoxNivelBronce2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NIVEL ORO"
+            android:textColor="#888888"
+            android:textStyle="italic" />
+
+        <ProgressBar
+            android:id="@+id/progressBarTotal"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:max="100"
+            android:progress="0" />
+
+        <TextView
+            android:id="@+id/textViewProgresoTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="8dp"
+            android:text="0% completado" />
+
+        <!-- Botones de Verificación -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/buttonVerificando"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Verificando"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FFA500"
+                android:textColor="#FFF"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/buttonVerificado"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Verificado"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFF"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+            <Button
+                android:id="@+id/buttonEnviar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#2196F3"
+                android:text="Enviar"
+                android:textColor="#FFF"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/buttonFinalizar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#8F2FFF"
+            android:enabled="false"
+            android:text="FINALIZAR"
+            android:textColor="#FFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    </ScrollView>
+</LinearLayout>

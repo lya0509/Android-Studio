@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@drawable/usuario"
+            android:title="@string/menu_perfil" />
+        <item
+            android:id="@+id/nav_plan"
+            android:icon="@drawable/listado"
+            android:title="@string/menu_plan" />
+        <item
+            android:id="@+id/nav_insignias"
+            android:icon="@drawable/insignia"
+            android:title="@string/menu_insignias" />
+        <item
+            android:id="@+id/nav_Centro_de_actividades"
+            android:icon="@drawable/location"
+            android:title="@string/menu_Centro_de_actividades" />
+        <item
+            android:id="@+id/nav_achievements"
+            android:icon="@drawable/mundo"
+            android:title="Insignias Mundiales" />
+        <item
+            android:id="@+id/action_logout"
+            android:icon="@drawable/angle_left"
+            android:title="Cerrar sesión" />
+    </group>
+</menu>

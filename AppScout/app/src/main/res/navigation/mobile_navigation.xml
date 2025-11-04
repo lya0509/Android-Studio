@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.AppScout.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.example.AppScout.ui.perfil.PerfilFragment"
+        android:label="Perfil"
+        tools:layout="@layout/perfil" />
+
+    <fragment
+        android:id="@+id/nav_insignias"
+        android:name="com.example.AppScout.ui.insignias.InsigniasFragment"
+        android:label="@string/menu_insignias"
+        tools:layout="@layout/fragment_insignias" />
+
+    <fragment
+        android:id="@+id/nav_plan"
+        android:name="com.example.AppScout.ui.planprogresivo.PlanFragment"
+        android:label="@string/menu_plan"
+        tools:layout="@layout/plan_progresivo">
+        <action
+            android:id="@+id/action_planFragment_to_expedicionarioFragment"
+            app:destination="@id/expedicionarioFragment" />
+        <action
+            android:id="@+id/action_planFragment_to_precursorFragment"
+            app:destination="@id/precursorFragment" />
+        <action
+            android:id="@+id/action_planFragment_to_descubridorFragment"
+            app:destination="@id/descubridorFragment" />
+        <action
+            android:id="@+id/action_planFragment_to_fundadorFragment"
+            app:destination="@id/fundadorFragment" />
+        <action
+            android:id="@+id/action_planFragment_to_roverCiudadanoFragment"
+            app:destination="@id/roverCiudadanoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/expedicionarioFragment"
+        android:name="com.example.AppScout.ui.planprogresivo.ExpedicionarioFragment"
+        android:label="Expedicionario"
+        tools:layout="@layout/expedicionario" />
+
+    <fragment
+        android:id="@+id/precursorFragment"
+        android:name="com.example.AppScout.ui.planprogresivo.PrecursorFragment"
+        android:label="Precursor"
+        tools:layout="@layout/precursor" />
+
+    <fragment
+        android:id="@+id/descubridorFragment"
+        android:name="com.example.AppScout.ui.planprogresivo.DescubridorFragment"
+        android:label="Descubridor"
+        tools:layout="@layout/descubridor" />
+
+    <fragment
+        android:id="@+id/fundadorFragment"
+        android:name="com.example.AppScout.ui.planprogresivo.FundadorFragment"
+        android:label="Fundador"
+        tools:layout="@layout/fundador" />
+
+    <fragment
+        android:id="@+id/roverCiudadanoFragment"
+        android:name="com.example.AppScout.ui.planprogresivo.RoverCiudadanoFragment"
+        android:label="Rover Ciudadano"
+        tools:layout="@layout/rover_ciudadano" />
+
+    <!-- Navegacion de Centro de Actividades -->
+    <fragment
+        android:id="@+id/nav_Centro_de_actividades"
+        android:name="com.example.AppScout.ui.CentroActividades.CentroActividades"
+        android:label="@string/menu_Centro_de_actividades"
+        tools:layout="@layout/centro_actividades">
+        <action
+            android:id="@+id/action_centa_to_servicio_social"
+            app:destination="@id/servicioSocialFragment" />
+        <action
+            android:id="@+id/action_centa_to_vivencia_aire_libre"
+            app:destination="@id/vivenciaAireLibreFragment" />
+        <action
+            android:id="@+id/action_centa_to_desarrollo_personal"
+            app:destination="@id/desarrolloPersonalFragment" />
+        <action
+            android:id="@+id/action_centa_to_servicio_social_opcional"
+            app:destination="@id/servicioSocialOpcionalFragment" />
+        <action
+            android:id="@+id/action_centa_to_vivencia_aire_libre_opcional"
+            app:destination="@id/vivenciaAireLibreOpcionalFragment" />
+        <action
+            android:id="@+id/action_centa_to_desarrollo_personal_opcional"
+            app:destination="@id/desarrolloPersonalOpcionalFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/servicioSocialFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.ServicioSocialFragment"
+        android:label="Servicio Social"
+        tools:layout="@layout/fragment_servicio_social" />
+    <fragment
+        android:id="@+id/vivenciaAireLibreFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.VivenciaAireLibreFragment"
+        android:label="Vivencia al aire libre"
+        tools:layout="@layout/fragment_vivencia_aire_libre" />
+    <fragment
+        android:id="@+id/desarrolloPersonalFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.DesarrolloPersonalFragment"
+        android:label="Desarrollo personal"
+        tools:layout="@layout/fragment_desarrollo_personal" />
+    <fragment
+        android:id="@+id/servicioSocialOpcionalFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.ServicioSocialOpcionalFragment"
+        android:label="Servicio Social Opcional"
+        tools:layout="@layout/fragment_servicio_social_opcional" />
+    <fragment
+        android:id="@+id/vivenciaAireLibreOpcionalFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.VivenciaAireLibreOpcionalFragment"
+        android:label="Vivencia al aire libre Opcional"
+        tools:layout="@layout/fragment_vivencia_aire_libre_opcional" />
+    <fragment
+        android:id="@+id/desarrolloPersonalOpcionalFragment"
+        android:name="com.example.AppScout.ui.CentroActividades.DesarrolloPersonalOpcionalFragment"
+        android:label="Desarrollo Personal Opcional"
+        tools:layout="@layout/fragment_desarrollo_personal_opcional" />
+    <fragment
+        android:id="@+id/nav_achievements"
+        android:name="com.example.AppScout.ui.achievements.AchievementsFragment"
+        android:label="Logros Mundiales"
+        tools:layout="@layout/fragment_achievements" />
+    <!-- Fragmento para UsuarioB -->
+    <fragment
+        android:id="@+id/usuarioB"
+        android:name="com.example.AppScout.UsuarioB"
+        android:label="Usuario B"
+        tools:layout="@layout/usuariob" />
+
+    <!-- Fragmento para ver reportes de Usuario B -->
+    <fragment
+        android:id="@+id/verReportesFragment"
+        android:name="com.example.AppScout.VerReportesFragment"
+        android:label="Ver Reportes"
+        tools:layout="@layout/fragment_ver_reportes" />
+
+    <fragment
+        android:id="@+id/gestionarScoutsFragment"
+        android:name="com.example.AppScout.GestionarScoutsFragment"
+        android:label="Gestionar Scouts"
+        tools:layout="@layout/fragment_gestionar_scouts" />
+</navigation>

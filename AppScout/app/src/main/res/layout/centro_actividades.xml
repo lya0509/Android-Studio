@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Basicas Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BASICAS"
+            android:background="#6C4597"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Basicas Buttons -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_servicio_social"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Servicio social"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_vivencia_aire_libre"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Vivencia al aire libre"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_desarrollo_personal"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Desarrollo personal"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Opcionales Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPCIONALES"
+            android:background="#6C4597"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Opcionales Buttons -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_voluntariado_comunitario"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Servicio social"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_aventuras_aire_libre"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Vivencia al aire libre"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_crecimiento_individual"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Desarrollo personal"
+            android:backgroundTint="#EDE8F2"
+            android:textColor="#734F96"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

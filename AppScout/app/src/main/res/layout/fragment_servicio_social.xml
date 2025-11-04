@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Title Bar -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SERVICIO SOCIAL"
+            android:background="#E6E0F8"
+            android:textColor="#333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Religion Category -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp">
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="#6C4597"
+                android:layout_marginEnd="8dp"
+                android:layout_gravity="center_vertical"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Religion"
+                android:textStyle="bold"
+                android:textColor="#6C4597"
+                android:background="#F5F1FA"
+                android:padding="6dp"
+                android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_religion_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en ceremonias de su religión"/>
+        <CheckBox android:id="@+id/checkbox_religion_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en actividades de su religión"/>
+        <CheckBox android:id="@+id/checkbox_religion_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aplicar preceptos éticos a su vida"/>
+        <CheckBox android:id="@+id/checkbox_religion_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mantener contacto con su grupo espiritual"/>
+        <CheckBox android:id="@+id/checkbox_religion_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en proyectos de servicio su religión"/>
+        <CheckBox android:id="@+id/checkbox_religion_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en 2 campañas humanitarias"/>
+
+        <!-- Familia Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Familia" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_familia_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Asumir obligaciones en el hogar"/>
+        <CheckBox android:id="@+id/checkbox_familia_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dirigir un proyecto en el hogar"/>
+        <CheckBox android:id="@+id/checkbox_familia_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Promover actividades familiares"/>
+        <CheckBox android:id="@+id/checkbox_familia_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mantener armonía en su núcleo familiar"/>
+        <CheckBox android:id="@+id/checkbox_familia_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organizar cosas en su núcleo familiar"/>
+        <CheckBox android:id="@+id/checkbox_familia_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dar buena sociedad desde casa con su familia"/>
+
+        <!-- Comunidad Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Comunidad" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_comunidad_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Intervenir en actividad de la comunidad"/>
+        <CheckBox android:id="@+id/checkbox_comunidad_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en mejoramiento de su comunidad"/>
+        <CheckBox android:id="@+id/checkbox_comunidad_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Promover equidad de género infantil"/>
+        <CheckBox android:id="@+id/checkbox_comunidad_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en procesos comunitarios de desarrollo"/>
+        <CheckBox android:id="@+id/checkbox_comunidad_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ayudar a jóvenes a promover su desarrollo personal"/>
+        <CheckBox android:id="@+id/checkbox_comunidad_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar junto a su grupo en el sector de su comunidad"/>
+
+        <!-- Escuela o Trabajo Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Escuela o Trabajo" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_escuela_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aseguramiento académico en la parte"/>
+        <CheckBox android:id="@+id/checkbox_escuela_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aumentar productividad en el trabajo en 5%"/>
+        <CheckBox android:id="@+id/checkbox_escuela_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Servir de líder en una compañía de estudios"/>
+        <CheckBox android:id="@+id/checkbox_escuela_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Crear cuadro de estudio"/>
+        <CheckBox android:id="@+id/checkbox_escuela_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Proponer una mejora en sistema de trabajo"/>
+        <CheckBox android:id="@+id/checkbox_escuela_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aprender reglas de organización industrial"/>
+
+        <!-- Identidad Nacional Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Identidad Nacional" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_identidad_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Integrarse a Comunidad"/>
+        <CheckBox android:id="@+id/checkbox_identidad_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Revisar/interesarse sobre sus raíces históricas"/>
+        <CheckBox android:id="@+id/checkbox_identidad_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Buscar información sobre su nación en un país"/>
+        <CheckBox android:id="@+id/checkbox_identidad_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Conocer y reflexionar sobre la cultura de su región"/>
+        <CheckBox android:id="@+id/checkbox_identidad_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enumerar y demostrar símbolos nacionales"/>
+        <CheckBox android:id="@+id/checkbox_identidad_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demostrar el conocimiento sobre ceremonias o símbolos patrios"/>
+
+        <!-- Confirmar Button -->
+        <Button
+            android:id="@+id/btn_confirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar"
+            android:backgroundTint="#6C4597"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView> 

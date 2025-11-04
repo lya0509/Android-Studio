@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Title Bar -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DESARROLLO PERSONAL (OPCIONAL)"
+            android:background="#E6E0F8"
+            android:textColor="#333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- DESARROLLO CORPORAL Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="8dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DESARROLLO CORPORAL" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_corporal_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Formar parte de un equipo deportivo"/>
+        <CheckBox android:id="@+id/checkbox_corporal_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en un curso de supervivencia, rapel, escalada libre, etc."/>
+        <CheckBox android:id="@+id/checkbox_corporal_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tomar curso de rescate y salvamento"/>
+        <CheckBox android:id="@+id/checkbox_corporal_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Servir como sinodal en 2 actividades corporales de las unidades menores"/>
+        <CheckBox android:id="@+id/checkbox_corporal_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Crear actividades de bienestar físico"/>
+        <CheckBox android:id="@+id/checkbox_corporal_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Conocer su organismo y conservar un buen estado físico"/>
+
+        <!-- DESARROLLO CULTURAL Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DESARROLLO CULTURAL" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_cultural_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Inducir a miembros a participar en cursos artesanales"/>
+        <CheckBox android:id="@+id/checkbox_cultural_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Promover una exposición artesanal en su grupo"/>
+        <CheckBox android:id="@+id/checkbox_cultural_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organizar un concierto en el grupo e invitar a organizaciones juveniles"/>
+        <CheckBox android:id="@+id/checkbox_cultural_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organizar una fogata e invitar organizaciones juveniles"/>
+        <CheckBox android:id="@+id/checkbox_cultural_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adquirir habilidades en una actividad artesanal"/>
+        <CheckBox android:id="@+id/checkbox_cultural_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organizar y participar en una feria artesanal en su grupo"/>
+
+        <!-- DESARROLLO OCUPACIONAL Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DESARROLLO OCUPACIONAL" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_ocupacional_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ayudar a un compañero a conseguir empleo"/>
+        <CheckBox android:id="@+id/checkbox_ocupacional_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tomar un curso (Computación, Electrónica, etc.)"/>
+        <CheckBox android:id="@+id/checkbox_ocupacional_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elaborar metas para superar el puesto que ocupa en el trabajo"/>
+        <CheckBox android:id="@+id/checkbox_ocupacional_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Diseñar un proyecto para superar su producción"/>
+        <CheckBox android:id="@+id/checkbox_ocupacional_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Identificar medios para adquirir habilidades"/>
+        <CheckBox android:id="@+id/checkbox_ocupacional_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demostrar sus capacidades personales para desempeñar labores"/>
+
+        <!-- DESARROLLO SOCIAL Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DESARROLLO SOCIAL" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_social_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Visitar y comprender instituciones nacionales (Ministerios, Congreso, etc.)"/>
+        <CheckBox android:id="@+id/checkbox_social_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Integrarse a grupos de bienestar comunitario"/>
+        <CheckBox android:id="@+id/checkbox_social_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en actividades del Distrito"/>
+        <CheckBox android:id="@+id/checkbox_social_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar por 1 mes en actividades de otro clan"/>
+        <CheckBox android:id="@+id/checkbox_social_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vincularse a proyectos de integración de los países"/>
+        <CheckBox android:id="@+id/checkbox_social_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mantener contacto con miembros de la hermandad Scout mundial"/>
+
+        <!-- DESARROLLO ESPIRITUAL Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DESARROLLO ESPIRITUAL" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_espiritual_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ayudar a amigos a superar problemas"/>
+        <CheckBox android:id="@+id/checkbox_espiritual_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Realizar servicio a la comunidad"/>
+        <CheckBox android:id="@+id/checkbox_espiritual_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preparar espiritualmente a un hermano Scout novato en la rama"/>
+        <CheckBox android:id="@+id/checkbox_espiritual_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Escoger un grupo afín para un mejor crecimiento espiritual"/>
+        <CheckBox android:id="@+id/checkbox_espiritual_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en un retiro espiritual de su dogma de fe"/>
+        <CheckBox android:id="@+id/checkbox_espiritual_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en 2 servicios espirituales de otra comunidad"/>
+
+        <!-- LIDERAZGO Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LIDERAZGO" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_liderazgo_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organizar un foro con especialistas"/>
+        <CheckBox android:id="@+id/checkbox_liderazgo_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Proponer actividades donde se manifieste el liderazgo"/>
+        <CheckBox android:id="@+id/checkbox_liderazgo_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en la programación de actividades de las unidades menores"/>
+        <CheckBox android:id="@+id/checkbox_liderazgo_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dirigir una actividad artística"/>
+        <CheckBox android:id="@+id/checkbox_liderazgo_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Planificar, dirigir y desarrollar un servicio a la comunidad"/>
+        <CheckBox android:id="@+id/checkbox_liderazgo_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tomar curso de idiomas o computación"/>
+
+        <!-- Confirmar Button -->
+        <Button
+            android:id="@+id/btn_confirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar"
+            android:backgroundTint="#6C4597"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView> 

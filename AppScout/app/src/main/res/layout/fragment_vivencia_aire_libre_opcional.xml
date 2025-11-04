@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Title Bar -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VIVENCIA AL AIRE LIBRE (OPCIONAL)"
+            android:background="#E6E0F8"
+            android:textColor="#333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- CAMPISMO Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="8dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CAMPISMO" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_campismo_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en curso de supervivencia"/>
+        <CheckBox android:id="@+id/checkbox_campismo_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demostrar lo aprendido en curso de campismo"/>
+        <CheckBox android:id="@+id/checkbox_campismo_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Especializarse en un curso de rescate y salvamento"/>
+        <CheckBox android:id="@+id/checkbox_campismo_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demostrar lo aprendido en primeros auxilios"/>
+        <CheckBox android:id="@+id/checkbox_campismo_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preparar y dictar charlas de primeros auxilios a las unidades intermedias"/>
+        <CheckBox android:id="@+id/checkbox_campismo_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preparar y dictar charlas de rescate y salvamento a las unidades intermedias"/>
+
+        <!-- PIONERISMO Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PIONERISMO" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_pionerismo_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Actuar como instructor en ramas menores en la construcción de una torre de observación (4 m)"/>
+        <CheckBox android:id="@+id/checkbox_pionerismo_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elaborar exposición con maquetas de un campamento"/>
+        <CheckBox android:id="@+id/checkbox_pionerismo_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elaborar campamento de pionerismo francés"/>
+        <CheckBox android:id="@+id/checkbox_pionerismo_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tomar curso de cocina primitiva"/>
+        <CheckBox android:id="@+id/checkbox_pionerismo_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elaborar en campamento 3 comidas sin utensilios"/>
+        <CheckBox android:id="@+id/checkbox_pionerismo_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Asumir el cargo de intendente por 6 meses"/>
+
+        <!-- ESPECIALIDADES (ACTIVIDADES) Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ESPECIALIDADES (ACTIVIDADES)" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_especialidades_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Demostrar lo aprendido en su especialidad"/>
+        <CheckBox android:id="@+id/checkbox_especialidades_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Especializarse en un área de comunicación"/>
+        <CheckBox android:id="@+id/checkbox_especialidades_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en la planificación de un evento regional"/>
+        <CheckBox android:id="@+id/checkbox_especialidades_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Crear y enseñar un tipo de comunicación"/>
+        <CheckBox android:id="@+id/checkbox_especialidades_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Planificar y ejecutar una actividad del Jamboree del Aire"/>
+        <CheckBox android:id="@+id/checkbox_especialidades_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Planificar y ejecutar actividades multitudinarias de su rama"/>
+
+        <!-- EXPLORACIÓN Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EXPLORACIÓN" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_exploracion_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Visitar 2 poblaciones desconocidas por él"/>
+        <CheckBox android:id="@+id/checkbox_exploracion_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ayudar en actividades de exploración en unidades intermedias"/>
+        <CheckBox android:id="@+id/checkbox_exploracion_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Conocer 3 formas de comunicación no convencionales"/>
+        <CheckBox android:id="@+id/checkbox_exploracion_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Buscar sitios adecuados de campamento"/>
+        <CheckBox android:id="@+id/checkbox_exploracion_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en grupo excursionista"/>
+        <CheckBox android:id="@+id/checkbox_exploracion_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Promover 2 actividades de exploración con otros clanes"/>
+
+        <!-- LEY Y PROMESA Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LEY Y PROMESA" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_ley_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Servir de tutor de 2 jóvenes que inician la rama"/>
+        <CheckBox android:id="@+id/checkbox_ley_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Escoger y discutir un libro no Scout o película de crecimiento personal"/>
+        <CheckBox android:id="@+id/checkbox_ley_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Prestar un servicio a su Grupo"/>
+        <CheckBox android:id="@+id/checkbox_ley_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Participar en un curso de autoestima"/>
+        <CheckBox android:id="@+id/checkbox_ley_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Formar parte del equipo de servicio en un curso de autoestima"/>
+        <CheckBox android:id="@+id/checkbox_ley_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Respetar y acatar normas de su grupo y unidad"/>
+
+        <!-- CONSERVACIÓN Category -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <View android:layout_width="16dp" android:layout_height="16dp" android:background="#6C4597" android:layout_marginEnd="8dp" android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CONSERVACIÓN" android:textStyle="bold" android:textColor="#6C4597" android:background="#F5F1FA" android:padding="6dp" android:layout_marginBottom="4dp"/>
+        </LinearLayout>
+        <CheckBox android:id="@+id/checkbox_conservacion_1_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tomar curso de prevención de incendios forestales"/>
+        <CheckBox android:id="@+id/checkbox_conservacion_2_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Involucrar a la comunidad y unidad en proyecto ecológico"/>
+        <CheckBox android:id="@+id/checkbox_conservacion_3_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preparar y dictar charla de prevención de incendios a las unidades menores"/>
+        <CheckBox android:id="@+id/checkbox_conservacion_4_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estudiar y dictar charla sobre flora y fauna de Venezuela"/>
+        <CheckBox android:id="@+id/checkbox_conservacion_5_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Diseñar y llevar a cabo campaña de reciclaje"/>
+        <CheckBox android:id="@+id/checkbox_conservacion_6_opc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elaborar proyecto de cómo preservar nuestras etnias"/>
+
+        <!-- Confirmar Button -->
+        <Button
+            android:id="@+id/btn_confirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar"
+            android:backgroundTint="#6C4597"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView> 

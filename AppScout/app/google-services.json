@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "47965081593",
+    "project_id": "waza-211c6",
+    "storage_bucket": "waza-211c6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47965081593:android:ed0bbccdab2e386a777728",
+        "android_client_info": {
+          "package_name": "com.example.wazalogin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "47965081593-gu59lboj3gkl6to9m62uvmreqgdr2alq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wazalogin",
+            "certificate_hash": "374bce3a622d81cfa35da7cfd09b2ee97f2ed001"
+          }
+        },
+        {
+          "client_id": "47965081593-b1613v3609gapqha94voncb9llrgj4v3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ZqHLT2n1uDTVNefQGcw163zqp_6zrpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "47965081593-b1613v3609gapqha94voncb9llrgj4v3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

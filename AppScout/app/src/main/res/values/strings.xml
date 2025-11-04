@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Scout App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_perfil">Perfil</string>
+    <string name="menu_insignias">Insignias</string>
+    <string name="menu_plan">Plan Progresivo</string>
+    <string name="menu_Centro_de_actividades">Centro de Actividades</string>
+</resources>
